@@ -1,0 +1,3 @@
+id,nome,cpf,numeroVoo,origem,destino,dataHora,classe,valor,status
+1,Guilherme Carvalho,56787654345,TAM2345,Porto Alegre,Recife,2026-01-20T06:20,EXECUTIVA,715,00,RESERVADA
+2,Guilherme ,56787654344,VOE4321,Brasília,Florianópolis,2026-01-25T11:10,EXECUTIVA,624,00,RESERVADA

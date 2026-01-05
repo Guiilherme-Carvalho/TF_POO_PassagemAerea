@@ -1,0 +1,6 @@
+numeroVoo,origem,destino,dataHora,assentosDisponiveis,precoBase
+VOE4321,Brasília,Florianópolis,2026-01-25T11:10,109,480,00
+TAM2345,Porto Alegre,Recife,2026-01-20T06:20,89,550,00
+LA5678,Belo Horizonte,Salvador,2026-01-12T14:00,80,420,00
+AZ1234,São Paulo,Rio de Janeiro,2026-01-10T08:30,120,350,00
+GOL9101,Curitiba,Fortaleza,2026-01-15T19:45,100,600,00
